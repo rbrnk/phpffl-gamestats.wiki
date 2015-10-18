@@ -37,6 +37,6 @@ Phpffl-gamestats is an ad hoc script I've been using the past couples years in o
 * You'll need to periodically update the player lookup data:
 `python update_player_ids.py`
 
-* A `gamestats_error.log` file will contain any players not found.
+* A `gamestats_error.log` file will log any players not found when `gamestats.py` runs.
 
 * Sometimes the `update_player_ids.py` script is unable to determine who a player is due to players first names being nicknames, etc.  You may have to manually find and add player ids to the `playerids.txt` file, feel free to do so.
