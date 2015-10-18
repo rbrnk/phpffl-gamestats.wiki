@@ -15,7 +15,7 @@ phpffl-gamestats is an ad hoc script I've been using the past couples years in o
 
 4. Text files will be created in the directory `gamestats`.
 
-5. There is a simple gameStats.php file included which displays the file when requested by phpFFL.  Just update `Stats_Base_URL` in your phpFFL's `config_global` to your web server's gameStats.php location.
+5. There is a simple gameStats.php file included which displays any phpFFL requested stat file.  Just update `Stats_Base_URL` in your phpFFL's `config_global` to be the aforementioned gameStats.php location.
 
 
 ### Other Info
