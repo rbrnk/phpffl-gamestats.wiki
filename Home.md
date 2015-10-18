@@ -13,8 +13,17 @@ Phpffl-gamestats is an ad hoc script I've been using the past couples years in o
 3. Run gamestats.py
 `python gamestats.py`
 
+4. Text files will be created in the directory `gamestats`.
+
+5. You'll need to create your own gameStats.php that simply prints the gamestats file when requested by your phpFFL installation.
+
 
 ### Other Info
+
+By default the script gets stats for the current week.  But you can also specify a past year, week, and phase to get stats for:
+`python gamestats.py -w 1 -y 2015` to get stats for week 1 of the 2015 season
+or
+`python gamestats.py -w 1 -y 2015 -p PRE` to get pre-season week 1 stats of the 2015 season
 
 To update the player lookup data:
 `python update_player_ids.py`
