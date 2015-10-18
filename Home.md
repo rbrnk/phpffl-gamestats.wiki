@@ -21,4 +21,4 @@ To update the player lookup data:
 
 A `gamestats_error.log` file will contain any players not found.
 
-Sometimes the `update_player_ids.py` script is unable to determine who a player is.  You may have to manually find and add player ids to the `playerids.txt` file.
+Sometimes the `update_player_ids.py` script is unable to determine who a player is due to players first names being nicknames, etc.  You may have to manually find and add player ids to the `playerids.txt` file, feel free to do so.
