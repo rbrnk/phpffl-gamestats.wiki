@@ -20,6 +20,10 @@ Phpffl-gamestats is an ad hoc script I've been using the past couples years in o
 
 ### Other Info
 
+* To get help:
+
+ `python gamestats.py -h`
+
 * By default the script gets stats for the current week.  But you can also specify a past year, week, and phase to get stats for:
 
  To get stats for week 1 of the 2015 season:
